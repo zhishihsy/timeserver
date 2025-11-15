@@ -35,7 +35,7 @@ int main() {
     return 1;
   }
 
-  // 、监听连接
+  // 监听连接
   if (listen(server_fd, 5) < 0) {  // 5 是等待队列的最大长度
     std::cerr << "Listen 失败: " << strerror(errno) << std::endl;
     close(server_fd);
